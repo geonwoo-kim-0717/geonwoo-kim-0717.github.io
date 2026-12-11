@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /zero-to-legend/redesign/
 Sitemap: https://geonwoo-kim-0717.github.io/zero-to-legend/sitemap.xml
